@@ -1,0 +1,20 @@
+{
+  "name": "ai-code-belajar",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "1. inisialisasi git\r 2. inisialisasi npm\r 3. inisialisasi package yang dibutuhkan : express , multer , cors ,@google/genai . dotenv\r 4. tambahkan .gitignore untuk node_modules dan .env\r 5. buat file .env untuk menyimpan GEMINI_API_KEY\r 6. buat file .env.example untuk contoh env variable\r 7. buat file index.js untuk menulis kode server \r 8. jalankan node index.js",
+  "dependencies": {
+    "@google/genai": "^1.21.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "multer": "^2.0.2"
+  }
+}
